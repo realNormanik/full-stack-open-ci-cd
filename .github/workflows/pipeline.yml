@@ -39,8 +39,8 @@ jobs:
           status: success
           title: 'A new version of Pokedex deployed'
           description: |
-            to https://twoja-aplikacja.onrender.com
             Commit: ${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}
+            Author: ${{ github.actor }}
       - name: Notify about failure
         if: ${{ failure() }}
         uses: sarisia/actions-status-discord@v1

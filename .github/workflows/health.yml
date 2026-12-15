@@ -3,7 +3,7 @@ name: Periodic health check
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '0 12 * * *'
 
 jobs:
   health_check:
@@ -12,6 +12,6 @@ jobs:
       - name: Check the deployed service URL
         uses: jtalk/url-health-check-action@v4
         with:
-          url: https://full-stack-open-ci-cd-rkpb.onrender.com/health-broken
+          url: https://full-stack-open-ci-cd-rkpb.onrender.com/health
           max-attempts: 3
           retry-delay: 30s

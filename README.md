@@ -14,3 +14,7 @@ Start by running `npm install` inside the project folder
 
 demo is available on https://full-stack-open-ci-cd-rkpb.onrender.com/
 
+## CI/CD pipeline for my own application
+
+The exercise where I built a similar CI/CD pipeline for my own application (phonebook)
+is in a separate repository: https://github.com/realNormanik/full-stack-open-phonebook-ci-cd

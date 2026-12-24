@@ -50,5 +50,10 @@ module.exports = {
       filename: "./index.html",
       favicon: "./public/favicon.ico",
     }),
+    new HtmlWebPackPlugin({ 
+      filename: "health/index.html", 
+      templateContent: "ok", 
+      inject: false 
+    }),
   ],
 };
